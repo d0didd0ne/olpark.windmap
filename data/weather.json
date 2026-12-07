@@ -1,6 +1,6 @@
 {
   "_설명": "GitHub Actions가 매시 50분에 갱신해요. 값이 없는 시각은 비워 둬요(임의로 채우지 않음).",
-  "저장시각": "2026-12-07T15:48:54.120Z",
+  "저장시각": "2026-12-07T16:44:56.943Z",
   "예보": [
     {
       "baseDate": "20261207",
@@ -8983,36 +8983,6 @@
       "category": "T1H",
       "value": "8",
       "source": "ultra"
-    },
-    {
-      "baseDate": "20261207",
-      "baseTime": "2200",
-      "fcstDate": "20261208",
-      "fcstTime": "0000",
-      "category": "LGT",
-      "value": "0",
-      "source": "ultra",
-      "유지": "직전갱신"
-    },
-    {
-      "baseDate": "20261207",
-      "baseTime": "2200",
-      "fcstDate": "20261208",
-      "fcstTime": "0000",
-      "category": "RN1",
-      "value": "강수없음",
-      "source": "ultra",
-      "유지": "직전갱신"
-    },
-    {
-      "baseDate": "20261207",
-      "baseTime": "2200",
-      "fcstDate": "20261208",
-      "fcstTime": "0000",
-      "category": "T1H",
-      "value": "9",
-      "source": "ultra",
-      "유지": "직전갱신"
     }
   ],
   "실패기록": []
