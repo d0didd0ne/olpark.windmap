@@ -1,6 +1,6 @@
 {
   "_설명": "GitHub Actions가 매시 50분에 갱신해요. 값이 없는 시각은 비워 둬요(임의로 채우지 않음).",
-  "저장시각": "2026-12-12T02:39:28.481Z",
+  "저장시각": "2026-12-12T04:16:33.758Z",
   "예보": [
     {
       "baseDate": "20261212",
@@ -13,66 +13,66 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "UUU",
-      "value": "0.4",
-      "source": "ultra"
+      "value": "0.1",
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "VVV",
-      "value": "0.1",
-      "source": "ultra"
+      "value": "-0.1",
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "VEC",
-      "value": "256",
-      "source": "ultra"
+      "value": "315",
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "WSD",
-      "value": "0.1",
-      "source": "ultra"
+      "value": "0.2",
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "SKY",
-      "value": "3",
-      "source": "ultra"
+      "value": "1",
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "PTY",
       "value": "0",
-      "source": "ultra"
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "POP",
       "value": "0",
-      "source": "ultra"
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
@@ -94,12 +94,12 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1100",
       "fcstDate": "20261212",
       "fcstTime": "1200",
       "category": "REH",
-      "value": "60",
-      "source": "ultra"
+      "value": "75",
+      "source": "vilage"
     },
     {
       "baseDate": "20261212",
@@ -121,250 +121,250 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1300",
       "category": "UUU",
-      "value": "0.6",
+      "value": "0.1",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1300",
       "category": "VVV",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "VEC",
-      "value": "279",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "WSD",
-      "value": "1",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "SKY",
-      "value": "1",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "PTY",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "POP",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "WAV",
-      "value": "0",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "PCP",
-      "value": "강수없음",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "REH",
-      "value": "55",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1300",
-      "category": "SNO",
-      "value": "적설없음",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "TMP",
-      "value": "6",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "UUU",
-      "value": "0.7",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "VVV",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "VEC",
-      "value": "270",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "WSD",
-      "value": "1",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "SKY",
-      "value": "1",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "PTY",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "POP",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "WAV",
-      "value": "0",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "PCP",
-      "value": "강수없음",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "REH",
-      "value": "55",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "SNO",
-      "value": "적설없음",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1100",
-      "fcstDate": "20261212",
-      "fcstTime": "1500",
-      "category": "TMP",
-      "value": "6",
-      "source": "vilage"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1500",
-      "category": "UUU",
       "value": "0.8",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "VEC",
+      "value": "187",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "WSD",
+      "value": "1",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "SKY",
+      "value": "1",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "PTY",
+      "value": "0",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "POP",
+      "value": "0",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "WAV",
+      "value": "0",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "PCP",
+      "value": "강수없음",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "REH",
+      "value": "50",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
+      "category": "SNO",
+      "value": "적설없음",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "TMP",
+      "value": "6",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "UUU",
+      "value": "0.3",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "VVV",
+      "value": "0.8",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "VEC",
+      "value": "201",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "WSD",
+      "value": "1",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "SKY",
+      "value": "1",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "PTY",
+      "value": "0",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "POP",
+      "value": "0",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "WAV",
+      "value": "0",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "PCP",
+      "value": "강수없음",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "REH",
+      "value": "45",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1400",
+      "category": "SNO",
+      "value": "적설없음",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1100",
+      "fcstDate": "20261212",
+      "fcstTime": "1500",
+      "category": "TMP",
+      "value": "6",
+      "source": "vilage"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1500",
+      "category": "UUU",
+      "value": "0.5",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "VVV",
-      "value": "-0.5",
+      "value": "0",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "VEC",
-      "value": "307",
+      "value": "281",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "WSD",
@@ -373,7 +373,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "SKY",
@@ -382,7 +382,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "PTY",
@@ -391,7 +391,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "POP",
@@ -418,11 +418,11 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "REH",
-      "value": "50",
+      "value": "45",
       "source": "ultra"
     },
     {
@@ -454,34 +454,34 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "UUU",
-      "value": "0.2",
+      "value": "0",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "VVV",
-      "value": "-0.1",
+      "value": "0.1",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "VEC",
-      "value": "315",
+      "value": "180",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "WSD",
@@ -490,16 +490,16 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "SKY",
-      "value": "1",
+      "value": "3",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "PTY",
@@ -508,11 +508,11 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "POP",
-      "value": "0",
+      "value": "20",
       "source": "ultra"
     },
     {
@@ -535,11 +535,11 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "REH",
-      "value": "60",
+      "value": "55",
       "source": "ultra"
     },
     {
@@ -562,66 +562,66 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "UUU",
       "value": "0.1",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "VVV",
-      "value": "0",
-      "source": "vilage"
+      "value": "0.1",
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "VEC",
-      "value": "270",
-      "source": "vilage"
+      "value": "225",
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "WSD",
       "value": "0.1",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "SKY",
       "value": "3",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "PTY",
       "value": "0",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "POP",
       "value": "20",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
@@ -643,12 +643,12 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1700",
       "category": "REH",
-      "value": "70",
-      "source": "vilage"
+      "value": "65",
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
@@ -670,66 +670,66 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "UUU",
       "value": "0",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "VVV",
-      "value": "-0.3",
-      "source": "vilage"
+      "value": "-0.2",
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "VEC",
       "value": "0",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "WSD",
-      "value": "0.3",
-      "source": "vilage"
+      "value": "0.1",
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "SKY",
-      "value": "4",
-      "source": "vilage"
+      "value": "1",
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "PTY",
       "value": "0",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "POP",
-      "value": "30",
-      "source": "vilage"
+      "value": "0",
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
@@ -751,12 +751,12 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1100",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1800",
       "category": "REH",
       "value": "75",
-      "source": "vilage"
+      "source": "ultra"
     },
     {
       "baseDate": "20261212",
@@ -7519,25 +7519,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "LGT",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1200",
-      "category": "LGT",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1300",
       "category": "LGT",
@@ -7546,7 +7528,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1400",
       "category": "LGT",
@@ -7555,7 +7537,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "LGT",
@@ -7564,7 +7546,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "LGT",
@@ -7573,34 +7555,25 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "PTY",
+      "fcstTime": "1700",
+      "category": "LGT",
       "value": "0",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "RN1",
-      "value": "강수없음",
+      "fcstTime": "1800",
+      "category": "LGT",
+      "value": "0",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1200",
-      "category": "RN1",
-      "value": "강수없음",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1300",
       "category": "RN1",
@@ -7609,7 +7582,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1400",
       "category": "RN1",
@@ -7618,7 +7591,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1500",
       "category": "RN1",
@@ -7627,7 +7600,7 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
       "fcstTime": "1600",
       "category": "RN1",
@@ -7636,160 +7609,75 @@
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "SKY",
-      "value": "1",
+      "fcstTime": "1700",
+      "category": "RN1",
+      "value": "강수없음",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
-      "fcstTime": "1100",
+      "fcstTime": "1800",
+      "category": "RN1",
+      "value": "강수없음",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1300",
       "category": "T1H",
-      "value": "4",
+      "value": "6",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
-      "fcstTime": "1200",
+      "fcstTime": "1400",
+      "category": "T1H",
+      "value": "7",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1500",
+      "category": "T1H",
+      "value": "7",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1600",
+      "category": "T1H",
+      "value": "6",
+      "source": "ultra"
+    },
+    {
+      "baseDate": "20261212",
+      "baseTime": "1200",
+      "fcstDate": "20261212",
+      "fcstTime": "1700",
       "category": "T1H",
       "value": "5",
       "source": "ultra"
     },
     {
       "baseDate": "20261212",
-      "baseTime": "1000",
+      "baseTime": "1200",
       "fcstDate": "20261212",
-      "fcstTime": "1300",
+      "fcstTime": "1800",
       "category": "T1H",
-      "value": "6",
+      "value": "4",
       "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1400",
-      "category": "T1H",
-      "value": "6",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1500",
-      "category": "T1H",
-      "value": "6",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1600",
-      "category": "T1H",
-      "value": "6",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "REH",
-      "value": "65",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "UUU",
-      "value": "0.4",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "VVV",
-      "value": "0.1",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "VEC",
-      "value": "256",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "WSD",
-      "value": "0.1",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "1000",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "POP",
-      "value": "0",
-      "source": "ultra"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "0800",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "TMP",
-      "value": "3",
-      "source": "vilage",
-      "유지": "직전갱신"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "0800",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "WAV",
-      "value": "0",
-      "source": "vilage",
-      "유지": "직전갱신"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "0800",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "PCP",
-      "value": "강수없음",
-      "source": "vilage",
-      "유지": "직전갱신"
-    },
-    {
-      "baseDate": "20261212",
-      "baseTime": "0800",
-      "fcstDate": "20261212",
-      "fcstTime": "1100",
-      "category": "SNO",
-      "value": "적설없음",
-      "source": "vilage",
-      "유지": "직전갱신"
     }
   ],
   "실패기록": []
